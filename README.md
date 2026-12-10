@@ -29,7 +29,8 @@ Execute the program using runserver command.
 
 PROGRAM
 
-```{% load static %}
+```
+{% load static %}
 <!DOCTYPE html>
 <html>
 <head>
@@ -85,7 +86,8 @@ PROGRAM
     </table>
 </div>
 </body>
-</html>```
+</html>
+```
 
 OUTPUT
 
