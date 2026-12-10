@@ -91,8 +91,8 @@ PROGRAM
 
 OUTPUT
 
-<img width="937" height="403" alt="Screenshot 2026-11-26 150953" src="https://github.com/user-attachments/assets/54939f38-5462-41ff-adc9-850f2a4c5b64" />
-<img width="1155" height="527" alt="Screenshot 2026-12-10 152321" src="https://github.com/user-attachments/assets/27390424-acfa-47fd-b77a-26733c643e68" />
+<img width="1190" height="1062" alt="Screenshot 2026-12-10 154516" src="https://github.com/user-attachments/assets/2671d9f0-a937-4f32-a22c-3c1c8f8b4e60" />
+
 
 
 RESULT
